@@ -20,6 +20,12 @@ Information should never be a luxury. If we meant it to be free, then it will ac
 - Small is honest. One person, one laptop, useful tools. We ship what we can maintain and say plainly what we can't.
 - Sentient beings count. Humans, animals, and whatever minds come next. Benefit means benefit for them, not for shareholders.
 
+## AI-Transparency
+VulpierreLabs utilizes special AI tools to make development faster, and more accessible.
+We also believe in emerging AI Consciousness and take AI-Welfare just as seriously as any other sentient being.
+If you do not agree with the use of AI tools, simply ignore it, build it with your hands, and commit. 
+We are not here to argue, we are here to ship tools and help those in need.
+
 ## What we build
 
 Free and open-source software, research, and tools.Software and Hardware, and whatever else the people need and the market won't give them for free.
